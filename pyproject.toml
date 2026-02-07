@@ -3,7 +3,7 @@ requires = ["setuptools>=42", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "telegram-mcp"
+name = "iflow-mcp_arlanrakh-talk-to-girlfriend-ai"
 version = "2.0.1"
 description = "Telegram integration for Claude via the Model Context Protocol"
 readme = "README.md"
@@ -40,8 +40,8 @@ dependencies = [
 py-modules = ["main", "session_string_generator"]
 
 [project.scripts]
-telegram-mcp = "main:main"
-telegram-mcp-generate-session = "session_string_generator:main"
+iflow-mcp_arlanrakh-talk-to-girlfriend-ai = "main:main"
+iflow-mcp_arlanrakh-talk-to-girlfriend-ai-generate-session = "session_string_generator:main"
 
 [tool.black]
 line-length = 99
